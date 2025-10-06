@@ -1,0 +1,44 @@
+{
+    "name": "posthog-user-details-capture",
+    "version": "1.0.0",
+    "description": "A lightweight client-side JavaScript utility that automatically captures user details from URL query parameters and stores them in PostHog analytics.",
+    "main": "store_user_details.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/yourusername/posthog-user-details-capture.git"
+    },
+    "keywords": [
+        "posthog",
+        "analytics",
+        "user-tracking",
+        "url-parameters",
+        "javascript",
+        "client-side",
+        "user-details",
+        "web-analytics"
+    ],
+    "author": "Your Name <your.email@example.com>",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/yourusername/posthog-user-details-capture/issues"
+    },
+    "homepage": "https://github.com/yourusername/posthog-user-details-capture#readme",
+    "files": [
+        "store_user_details.js",
+        "README.md",
+        "LICENSE",
+        "CHANGELOG.md"
+    ],
+    "engines": {
+        "node": ">=12.0.0"
+    },
+    "browserslist": [
+        "> 1%",
+        "last 2 versions",
+        "not dead",
+        "not ie 11"
+    ]
+}
